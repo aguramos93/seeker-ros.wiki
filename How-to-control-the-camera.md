@@ -15,3 +15,9 @@ To control the camera commands of Seeker we have the next list of parameters to 
 | stop_video  | Stop to record the video  |
 | invert  | Invert record state  |
 | switch  | Switch between photo and video modes  |
+
+For example, to take a photo we command:
+
+```
+$ roslaunch seeker_ros seeker.launch camera:='photo'
+```
