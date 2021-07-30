@@ -1,6 +1,6 @@
 # Welcome to the seeker-ros wiki!
 
-In this wiki we will learn how to control the camera and the gimbal of the Seeker 10 v2 camera using Robot Operating System.
+In this wiki we will learn how to control the camera and the gimbal of the Seeker 10 v2 camera using Robot Operating System:
 
 * [Getting started with Seeker 10 v2](https://github.com/aguramos93/seeker-ros/wiki/Getting-started-with-Seeker-10-v2)
 
