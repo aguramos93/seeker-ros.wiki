@@ -4,7 +4,7 @@ First, we need to connect Seeker to our PC via USB-TTL. You can download the man
 
 After that, we need to connect the micro-HDMI port of the camera to another USB port of our PC using a USB to HDMI adapter, something necessary to see the streaming of the camera.
 
-Now we have to power on by connecting the camera to a 3S/4S LiPo battery.
+Now we need to power on the camera by connecting it to a 3S / 4S LiPo battery.
 
 Once we have done this, we can see the video stream launching the next command:
 
