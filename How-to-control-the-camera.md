@@ -8,8 +8,8 @@ To control the Seeker camera commands we have the next list of parameters to use
 | zoom_in  | Increase the zoom of the camera  |
 | stop_zoom  | Stop the zoom of the camera  |
 | focus_out  | Decrease the focus of the camera  |
-| focus_in  | Increase the zoom of the camera  |
-| stop_focus  | Stop the zoom of the camera  |
+| focus_in  | Increase the focus of the camera  |
+| stop_focus  | Stop the focus of the camera  |
 | photo  | Take a photo  |
 | start_video  | Start to record a video  |
 | stop_video  | Stop to record the video  |
@@ -28,4 +28,4 @@ In the cases we want to command a zoom we can also send the time we want to do i
 $ roslaunch seeker_ros seeker.launch camera:='zoom_in' time:=0.5
 ```
 
-increase the zoom during 0.5 seconds.
+increases the zoom during 0.5 seconds.
