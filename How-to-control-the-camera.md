@@ -21,3 +21,11 @@ For example, to take a photo we command:
 ```
 $ roslaunch seeker_ros seeker.launch camera:='photo'
 ```
+
+In the cases we want to command a zoom we can also send the time we want to do it (1 second by default). For example:
+
+ ```
+$ roslaunch seeker_ros seeker.launch camera:='zoom_in' time:=0.5
+```
+
+increase the zoom during 0.5 seconds.
