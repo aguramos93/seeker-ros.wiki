@@ -20,3 +20,5 @@ $ roslaunch seeker_ros seeker.launch yaw:=90 roll:=45
 ```
 
 rotate the gimbal in yaw angle 90 degrees and in roll angle 45 degrees, referenced in the own frame of the gimbal, that means, in the local referenced frame FLD (Front: X positive, Left: Y positive, Down: Z positive).
+
+Note that launch seeker without parameters center the gimbal in its local (0, 0, 0).
