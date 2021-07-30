@@ -9,4 +9,4 @@ To control the gimbal in the speed mode we have to launch it with mode = 1 and i
 
 `$ roslaunch seeker_ros seeker.launch mode:=1 yaw:=10 pitch:=20`
 
-rotate the gimbal in yaw angle at a speed of 10deg/s and in pitch angle at 20 deg/s.
+rotate the gimbal in yaw angle at a speed of 10 deg/s and in pitch angle at 20 deg/s.
