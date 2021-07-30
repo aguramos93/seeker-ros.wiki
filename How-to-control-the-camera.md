@@ -2,7 +2,10 @@
 
 To control the camera commands of Seeker we have the next list of parameters to use:
 
-| Primer encabezado | Segundo encabezado |
+| Command | Description |
 | ------------- | ------------- |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
+| zoom_out  | Contenido de la celda  |
+| zoom_in  | Contenido de la celda  |
+| zoom_in  | Contenido de la celda  |
+| zoom_in  | Contenido de la celda  |
+| zoom_in  | Contenido de la celda  |
