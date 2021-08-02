@@ -1,4 +1,4 @@
-### Getting started with Seeker 10 v2
+## Getting started with Seeker 10 v2
 
 1. First, we need to connect Seeker to our PC via USB-TTL. You can download the manual from [FoxTech webpage](https://www.foxtechfpv.com/seeker-10-v2-hd-10x-optical-zoom-camera-with-3-axis-gimbal.html).
 
