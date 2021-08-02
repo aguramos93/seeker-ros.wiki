@@ -7,7 +7,7 @@
 ```
 rosrun seeker_ros save_waypoints.py
 ```
-and named the file where waypoints are saved.
+and name the file where waypoints are saved.
 
 2. Second, in other terminal launch `seeker.launch` several times with different angles saving each waypoint pressing Enter in the first terminal.
 
