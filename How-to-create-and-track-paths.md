@@ -17,7 +17,7 @@ You can also create or change paths by modifying the `.yaml` directly.
 
 ### How to track a path
 
-Once you hace a path file, you only need to launch
+Once you have a path file, you only need to launch
 
 ```
 roslaunch seeker_ros path.launch
