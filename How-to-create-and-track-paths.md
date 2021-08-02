@@ -1,6 +1,6 @@
-### How to create and track paths
+## How to create and track paths
 
-# How to create a path
+### How to create a path
 
 1. First, you need to run the save waypoints script:
 
@@ -13,4 +13,4 @@ and named the file where waypoints are saved.
 
 By this way, a path file `.yaml` is created in `/plans` folder.
 
-# How to track a path
+### How to track a path
