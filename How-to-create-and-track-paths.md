@@ -11,6 +11,6 @@ and name the file where waypoints are saved.
 
 2. Second, in other terminal launch `seeker.launch` several times with different angles saving each waypoint pressing Enter in the first terminal.
 
-By this way, a path file `.yaml` is created in `/plans` folder.
+By this way, a path file `.yaml` is created in the `/plans` folder.
 
 ### How to track a path
