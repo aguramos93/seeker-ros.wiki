@@ -1,4 +1,4 @@
-### How to control the camera
+## How to control the camera
 
 To control the Seeker camera commands we have the next list of parameters to use:
 
