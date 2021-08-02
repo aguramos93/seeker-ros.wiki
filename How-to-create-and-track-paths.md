@@ -1,1 +1,16 @@
 ### How to create and track paths
+
+# How to create a path
+
+1. First, you need to run the save waypoints script:
+
+```
+rosrun seeker_ros save_waypoints.py
+```
+and named the file where waypoints are saved.
+
+2. Second, in other terminal launch `seeker.launch` several times with different angles saving each waypoint pressing Enter in the first terminal.
+
+By this way, a path file `.yaml` is created in `/plans` folder.
+
+# How to track a path
