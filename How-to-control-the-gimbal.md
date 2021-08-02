@@ -1,4 +1,4 @@
-### How to control the gimbal
+## How to control the gimbal
 
 To control the movement of the gimbal we can use two modes:
 
